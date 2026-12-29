@@ -1,0 +1,25 @@
+{
+  "seconds": 7,
+  "slides": [
+    { "id": "trip", "theme": "旅行・友人との時間", "title": ["来年も、再来年も。", "みんなで出かけよう。"],
+      "text": ["旅も、ランチも、季節のお出かけも。", "大切な人と楽しむひとときを、これからも。"],
+      "alt": "桜並木の川沿いの道を、笑い合いながら並んで歩く四人の女性", "image": "hv-trip", "imageSp": "hvsp-trip", "article": null },
+    { "id": "desk", "theme": "デスクワーク", "title": ["肩も腰も、気にしてきた。", "足だけ、見ていなかった。"],
+      "text": ["座って過ごす時間が長い毎日。", "いつもの靴や足元にも、少し目を向けてみませんか。"],
+      "alt": "夕日の差すオフィスで、席を立って帰り支度をする女性", "image": "hv-desk", "imageSp": "hvsp-desk", "article": null },
+    { "id": "stand", "theme": "現場・立ち仕事", "title": ["今日も一日、", "私を支えてくれた足へ。"],
+      "text": ["働く時間も、その後の自分の時間も。", "毎日頑張る足元を、大切に。"],
+      "alt": "夕方の光が入る工場の通路を、手袋を手に穏やかな表情で歩く作業着の男性", "image": "hv-stand", "imageSp": "hvsp-stand", "article": null },
+    { "id": "walk", "theme": "ウォーキング・健康づくり", "title": ["せっかく歩くなら、", "楽しく続けたい。"],
+      "text": ["健康のために始めたウォーキング。", "まずは、自分の足を知ることから。"],
+      "alt": "新緑の公園の道を、顔を見合わせて笑いながら歩く夫婦", "image": "hv-walk", "imageSp": "hvsp-walk", "article": null }
+  ],
+  "cards": [
+    { "text": "椅子から立ち上がるとき、腰が重い。", "image": "em-chair", "alt": "椅子のひじ掛けに手をついて立ち上がった人", "theme": "desk", "article": null },
+    { "text": "仕事が終わると、足がどっと疲れる。", "image": "em-work", "alt": "作業靴で通路を歩く足元", "theme": "stand", "article": "foot-health/#comfort" },
+    { "text": "いつも靴の同じ場所がすり減る。", "image": "em-sole", "alt": "歩く人のスニーカーの靴底", "theme": "walk", "article": "check-your-shoes/" },
+    { "text": "以前より、長く歩く自信がない。", "image": "em-road", "alt": "木漏れ日の中へ続く公園の道", "theme": "walk", "article": null },
+    { "text": "身体のケアはしているけれど、足元は見直したことがない。", "image": "em-care", "alt": "画面に映る足裏の測定結果", "theme": "desk", "article": null },
+    { "text": "自分に合う靴がよく分からない。", "image": "em-shoe", "alt": "スニーカーを手に取る人", "theme": "walk", "article": "check-your-shoes/" }
+  ]
+}

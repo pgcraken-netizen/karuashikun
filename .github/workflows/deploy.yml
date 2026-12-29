@@ -1,0 +1,35 @@
+name: ホームページを公開
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      SA: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_KARUASHIKUN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm run build
+      - name: 公開用の鍵を確認
+        if: env.SA == ''
+        run: |
+          echo "::error::Secrets に FIREBASE_SERVICE_ACCOUNT_KARUASHIKUN がないため、公開していません（README参照）"
+          exit 1
+      - uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_KARUASHIKUN }}
+          projectId: karuashikun
+          channelId: live
