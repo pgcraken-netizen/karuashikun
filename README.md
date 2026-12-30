@@ -20,7 +20,7 @@
 ## 検索の設定
 
 - 記事の先頭に `seoTitle:` `seoDescription:` を書くと、検索結果用の題名と説明だけを変えられる（画面の見出しはそのまま）
-- `noindex: true` を書いた記事は検索に出ない。`foot-health.md` は専門職の監修が済んだら、この行を消す
+- `noindex: true` を書いた記事は検索に出ない
 - `static/googlee52a3381c48c77c6.html` は Search Console の確認ファイル。消すと所有権の確認が外れる
 
 ## イベントの書式
