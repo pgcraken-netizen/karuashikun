@@ -38,7 +38,7 @@ const card = p => `<a class="card post" href="/journal/${p.slug}/">${pic(p.image
 const nav = [['/about/', '私たちの想い'], ['/service/', '足裏測定・料金'], ['/events/', '地域活動'], ['/journal/', '暮らしと足元の読みもの'], ['/contact/', 'お問い合わせ']];
 const logo = `<img src="/assets/logo.webp" width="280" height="315" alt=""><span><b>かる足くん</b><small>KARUASHI-KUN</small></span>`;
 const AREA = ['栃木県河内郡上三川町', '栃木県下野市'].map(name => ({ '@type': 'City', name }));
-const org = { '@type': 'Organization', '@id': S.siteUrl + '/#org', name: S.company, alternateName: [S.brand, 'かるあしくん'], address: { '@type': 'PostalAddress', addressCountry: 'JP', addressRegion: '栃木県', addressLocality: '河内郡上三川町' }, areaServed: AREA, url: S.siteUrl + '/', logo: S.siteUrl + '/assets/icon-180.png', telephone: '+81-' + S.phone.slice(1), sameAs: [S.instagram, S.note].filter(Boolean) };
+const org = { '@type': 'Organization', '@id': S.siteUrl + '/#org', name: S.company, alternateName: [S.brand, 'かるあしくん'], address: { '@type': 'PostalAddress', addressCountry: 'JP', addressRegion: '栃木県', addressLocality: '河内郡上三川町' }, areaServed: AREA, url: S.siteUrl + '/', logo: S.siteUrl + '/assets/icon-512.png', telephone: '+81-' + S.phone.slice(1), sameAs: [S.instagram, S.note].filter(Boolean) };
 // 右脇のSNSリンク（note は site.json に URL を入れるとリンクになる）
 const svg = d => `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const icCam = svg('<path d="M3 8.5h4l1.6-2.5h6.8L17 8.5h4V19H3z"/><circle cx="12" cy="13.4" r="3.2"/>'), icNote = svg('<path d="M13 4H5v16h13v-8"/><path d="M8.5 15.5l.7-3L18 3.7l2.3 2.3-8.8 8.8z"/>');
@@ -55,7 +55,7 @@ function page({ url, title, desc, body, crumbs, ld = [], image = '/assets/ogp.jp
 ${S.noindex || !index ? '<meta name="robots" content="noindex">' : ''}
 <link rel="canonical" href="${full}">
 <meta property="og:type" content="${type}"><meta property="og:site_name" content="${S.brand}"><meta property="og:locale" content="ja_JP"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${full}"><meta property="og:image" content="${S.siteUrl + image}"><meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#FFFCF5"><link rel="icon" href="/favicon.png"><link rel="apple-touch-icon" href="/assets/icon-180.png">
+<meta name="theme-color" content="#FFFCF5"><link rel="icon" type="image/png" sizes="192x192" href="/favicon.png"><link rel="icon" sizes="48x48" href="/favicon.ico"><link rel="apple-touch-icon" href="/assets/icon-180.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="/style.css?v=${ver}">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
