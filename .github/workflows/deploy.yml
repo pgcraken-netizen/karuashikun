@@ -19,6 +19,8 @@ jobs:
       SA: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_KARUASHIKUN }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main # 古い実行をやり直しても、常に最新版を公開する
       - uses: actions/setup-node@v4
         with:
           node-version: 22
